@@ -85,9 +85,17 @@
 
         If Decimal.TryParse(TextBox1.Text, firstNumber) AndAlso Decimal.TryParse(TextBox2.Text, secondNumber) Then
             Dim product As Decimal = firstNumber * secondNumber
-            Label1.Text = "Product: " & product
+            Label1.Text = "Product: " & product.ToString()
         Else
             Label1.Text = "Please enter valid numbers"
+        End If
+    End Sub
+
+    Private Sub TextBox1_TextChanged(sender As Object, e As EventArgs) Handles TextBox1.TextChanged
+        If TextBox1.Text.Trim() = "" Then
+            lblInputStatus.Text = "First input is empty"
+        Else
+            lblInputStatus.Text = "First input has text"
         End If
     End Sub
 End Class

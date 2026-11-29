@@ -35,6 +35,7 @@ Partial Class Form1
         lblCount = New Label()
         lstHistory = New ListBox()
         Button6 = New Button()
+        lblInputStatus = New Label()
         SuspendLayout()
         ' 
         ' Button1
@@ -151,11 +152,21 @@ Partial Class Form1
         Button6.Text = "Show History"
         Button6.UseVisualStyleBackColor = True
         ' 
+        ' lblInputStatus
+        ' 
+        lblInputStatus.AutoSize = True
+        lblInputStatus.Location = New Point(463, 375)
+        lblInputStatus.Name = "lblInputStatus"
+        lblInputStatus.Size = New Size(164, 25)
+        lblInputStatus.TabIndex = 13
+        lblInputStatus.Text = "First input is empty"
+        ' 
         ' Form1
         ' 
         AutoScaleDimensions = New SizeF(10F, 25F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
+        Controls.Add(lblInputStatus)
         Controls.Add(Button6)
         Controls.Add(lstHistory)
         Controls.Add(lblCount)
@@ -188,5 +199,6 @@ Partial Class Form1
     Friend WithEvents lblCount As Label
     Friend WithEvents lstHistory As ListBox
     Friend WithEvents Button6 As Button
+    Friend WithEvents lblInputStatus As Label
 
 End Class
