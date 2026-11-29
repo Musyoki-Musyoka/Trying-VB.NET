@@ -1,0 +1,78 @@
+﻿Public Class Form1
+    Private divisionCount As Integer = 0
+    Private Sub Button1_Click(sender As Object, e As EventArgs) Handles Button1.Click
+        Dim name As String = TextBox1.Text.Trim()
+
+        If name = "" Then
+            Label1.Text = "Please enter a name."
+        Else
+            Label1.Text = "Hello, " & name & "!"
+        End If
+
+    End Sub
+
+    Private Sub Button2_Click(sender As Object, e As EventArgs) Handles Button2.Click
+        Dim number As Decimal
+
+        If Decimal.TryParse(TextBox1.Text, number) Then
+            Label1.Text = "Double: " & (number * 2).ToString()
+        Else
+            Label1.Text = "Please enter a valid number"
+        End If
+    End Sub
+
+    Private Sub Button3_Click(sender As Object, e As EventArgs) Handles Button3.Click
+        Dim firstNumber As Decimal
+        Dim secondNumber As Decimal
+        If Decimal.TryParse(TextBox1.Text, firstNumber) AndAlso Decimal.TryParse(TextBox2.Text, secondNumber) Then
+            Dim total As Decimal = AddNumbers(firstNumber, secondNumber)
+
+            Label1.Text = "Total: " & total.ToString() & " | Results stored: " & results.Count.ToString()
+            results.Add(total)
+        Else
+            Label1.Text = "Please enter two valid numbers."
+        End If
+    End Sub
+
+    Private Sub Button4_Click(sender As Object, e As EventArgs) Handles Button4.Click
+        Dim firstNumber As Decimal
+        Dim secondNumber As Decimal
+        If Decimal.TryParse(TextBox1.Text, firstNumber) AndAlso Decimal.TryParse(TextBox2.Text, secondNumber) Then
+            Dim difference As Decimal = SubtractNumbers(firstNumber, secondNumber)
+
+            Label1.Text = "Difference: " & difference.ToString()
+        Else
+            Label1.Text = "Please enter two valid numbers."
+        End If
+    End Sub
+
+    Private Sub Button5_Click(sender As Object, e As EventArgs) Handles Button5.Click
+        Dim firstNumber As Decimal
+        Dim secondNumber As Decimal
+
+        If Decimal.TryParse(TextBox1.Text, firstNumber) AndAlso Decimal.TryParse(TextBox2.Text, secondNumber) Then
+            If secondNumber = 0 Then
+                Label1.Text = "Any number divided by zero is undefined"
+            Else
+                Dim quotient As Decimal = firstNumber / secondNumber
+                Label1.Text = "Quotient: " & quotient.ToString()
+
+                divisionCount = divisionCount + 1
+                lblCount.Text = "Successful divsions: " & divisionCount.ToString()
+            End If
+        Else
+            Label1.Text = "Please enter a valid number"
+        End If
+    End Sub
+
+
+    Private Function SubtractNumbers(first As Decimal, second As Decimal) As Decimal
+        Return first - second
+    End Function
+
+    Private Function AddNumbers(first As Decimal, second As Decimal) As Decimal
+        Return first + second
+    End Function
+
+    Private results As New List(Of Decimal)
+End Class
