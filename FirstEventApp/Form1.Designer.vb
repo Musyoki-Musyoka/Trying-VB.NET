@@ -22,6 +22,7 @@ Partial Class Form1
     'Do not modify it using the code editor.
     <System.Diagnostics.DebuggerStepThrough()>
     Private Sub InitializeComponent()
+        components = New ComponentModel.Container()
         Button1 = New Button()
         Label1 = New Label()
         TextBox1 = New TextBox()
@@ -36,6 +37,9 @@ Partial Class Form1
         lstHistory = New ListBox()
         Button6 = New Button()
         lblInputStatus = New Label()
+        Timer1 = New Timer(components)
+        lblTicks = New Label()
+        Button7 = New Button()
         SuspendLayout()
         ' 
         ' Button1
@@ -161,11 +165,35 @@ Partial Class Form1
         lblInputStatus.TabIndex = 13
         lblInputStatus.Text = "First input is empty"
         ' 
+        ' Timer1
+        ' 
+        Timer1.Interval = 1000
+        ' 
+        ' lblTicks
+        ' 
+        lblTicks.AutoSize = True
+        lblTicks.Location = New Point(53, 37)
+        lblTicks.Name = "lblTicks"
+        lblTicks.Size = New Size(69, 25)
+        lblTicks.TabIndex = 14
+        lblTicks.Text = "Ticks: 0"
+        ' 
+        ' Button7
+        ' 
+        Button7.Location = New Point(31, 65)
+        Button7.Name = "Button7"
+        Button7.Size = New Size(112, 34)
+        Button7.TabIndex = 15
+        Button7.Text = "Start timer"
+        Button7.UseVisualStyleBackColor = True
+        ' 
         ' Form1
         ' 
         AutoScaleDimensions = New SizeF(10F, 25F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
+        Controls.Add(Button7)
+        Controls.Add(lblTicks)
         Controls.Add(lblInputStatus)
         Controls.Add(Button6)
         Controls.Add(lstHistory)
@@ -200,5 +228,8 @@ Partial Class Form1
     Friend WithEvents lstHistory As ListBox
     Friend WithEvents Button6 As Button
     Friend WithEvents lblInputStatus As Label
+    Friend WithEvents Timer1 As Timer
+    Friend WithEvents lblTicks As Label
+    Friend WithEvents Button7 As Button
 
 End Class

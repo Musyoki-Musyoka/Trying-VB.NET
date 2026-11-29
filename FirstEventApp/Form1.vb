@@ -98,4 +98,15 @@
             lblInputStatus.Text = "First input has text"
         End If
     End Sub
+
+    Private tickCount As Integer = 0
+
+    Private Sub Button7_Click(sender As Object, e As EventArgs) Handles Button7.Click
+        Timer1.Start()
+    End Sub
+
+    Private Sub Timer1_Tick(sender As Object, e As EventArgs) Handles Timer1.Tick
+        tickCount = tickCount + 1
+        lblTicks.Text = "Ticks: " & tickCount.ToString()
+    End Sub
 End Class
