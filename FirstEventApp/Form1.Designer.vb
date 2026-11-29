@@ -69,7 +69,7 @@ Partial Class Form1
         Button2.Name = "Button2"
         Button2.Size = New Size(112, 34)
         Button2.TabIndex = 3
-        Button2.Text = "Double number"
+        Button2.Text = "Multiply"
         Button2.UseVisualStyleBackColor = True
         ' 
         ' TextBox2

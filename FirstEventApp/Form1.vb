@@ -11,15 +11,7 @@
 
     End Sub
 
-    Private Sub Button2_Click(sender As Object, e As EventArgs) Handles Button2.Click
-        Dim number As Decimal
 
-        If Decimal.TryParse(TextBox1.Text, number) Then
-            Label1.Text = "Double: " & (number * 2).ToString()
-        Else
-            Label1.Text = "Please enter a valid number"
-        End If
-    End Sub
 
     Private Sub Button3_Click(sender As Object, e As EventArgs) Handles Button3.Click
         Dim firstNumber As Decimal
@@ -85,5 +77,17 @@
         For Each result As Decimal In results
             lstHistory.Items.Add(result.ToString())
         Next
+    End Sub
+
+    Private Sub Button2_Click(sender As Object, e As EventArgs) Handles Button2.Click
+        Dim firstNumber As Decimal
+        Dim secondNumber As Decimal
+
+        If Decimal.TryParse(TextBox1.Text, firstNumber) AndAlso Decimal.TryParse(TextBox2.Text, secondNumber) Then
+            Dim product As Decimal = firstNumber * secondNumber
+            Label1.Text = "Product: " & product
+        Else
+            Label1.Text = "Please enter valid numbers"
+        End If
     End Sub
 End Class
