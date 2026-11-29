@@ -33,6 +33,8 @@ Partial Class Form1
         Button4 = New Button()
         Button5 = New Button()
         lblCount = New Label()
+        lstHistory = New ListBox()
+        Button6 = New Button()
         SuspendLayout()
         ' 
         ' Button1
@@ -63,7 +65,7 @@ Partial Class Form1
         ' 
         ' Button2
         ' 
-        Button2.Location = New Point(506, 230)
+        Button2.Location = New Point(208, 312)
         Button2.Name = "Button2"
         Button2.Size = New Size(112, 34)
         Button2.TabIndex = 3
@@ -116,7 +118,7 @@ Partial Class Form1
         ' 
         ' Button5
         ' 
-        Button5.Location = New Point(368, 230)
+        Button5.Location = New Point(66, 312)
         Button5.Name = "Button5"
         Button5.Size = New Size(112, 34)
         Button5.TabIndex = 9
@@ -126,17 +128,36 @@ Partial Class Form1
         ' lblCount
         ' 
         lblCount.AutoSize = True
-        lblCount.Location = New Point(113, 292)
+        lblCount.Location = New Point(131, 375)
         lblCount.Name = "lblCount"
         lblCount.Size = New Size(186, 25)
         lblCount.TabIndex = 10
         lblCount.Text = "Successful divisions: 0"
+        ' 
+        ' lstHistory
+        ' 
+        lstHistory.FormattingEnabled = True
+        lstHistory.Location = New Point(406, 230)
+        lstHistory.Name = "lstHistory"
+        lstHistory.Size = New Size(180, 129)
+        lstHistory.TabIndex = 11
+        ' 
+        ' Button6
+        ' 
+        Button6.Location = New Point(592, 239)
+        Button6.Name = "Button6"
+        Button6.Size = New Size(112, 64)
+        Button6.TabIndex = 12
+        Button6.Text = "Show History"
+        Button6.UseVisualStyleBackColor = True
         ' 
         ' Form1
         ' 
         AutoScaleDimensions = New SizeF(10F, 25F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
+        Controls.Add(Button6)
+        Controls.Add(lstHistory)
         Controls.Add(lblCount)
         Controls.Add(Button5)
         Controls.Add(Button4)
@@ -165,5 +186,7 @@ Partial Class Form1
     Friend WithEvents Button4 As Button
     Friend WithEvents Button5 As Button
     Friend WithEvents lblCount As Label
+    Friend WithEvents lstHistory As ListBox
+    Friend WithEvents Button6 As Button
 
 End Class

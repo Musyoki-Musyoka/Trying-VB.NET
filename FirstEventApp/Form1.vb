@@ -26,9 +26,8 @@
         Dim secondNumber As Decimal
         If Decimal.TryParse(TextBox1.Text, firstNumber) AndAlso Decimal.TryParse(TextBox2.Text, secondNumber) Then
             Dim total As Decimal = AddNumbers(firstNumber, secondNumber)
-
-            Label1.Text = "Total: " & total.ToString() & " | Results stored: " & results.Count.ToString()
             results.Add(total)
+            Label1.Text = "Total: " & total.ToString() & " | Results stored: " & results.Count.ToString()
         Else
             Label1.Text = "Please enter two valid numbers."
         End If
@@ -75,4 +74,16 @@
     End Function
 
     Private results As New List(Of Decimal)
+
+    Private Sub ListBox1_SelectedIndexChanged(sender As Object, e As EventArgs) Handles lstHistory.SelectedIndexChanged
+
+    End Sub
+
+    Private Sub Button6_Click(sender As Object, e As EventArgs) Handles Button6.Click
+        lstHistory.Items.Clear()
+
+        For Each result As Decimal In results
+            lstHistory.Items.Add(result.ToString())
+        Next
+    End Sub
 End Class
