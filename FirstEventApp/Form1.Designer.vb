@@ -41,6 +41,7 @@ Partial Class Form1
         lblTicks = New Label()
         Button7 = New Button()
         Button8 = New Button()
+        Button9 = New Button()
         SuspendLayout()
         ' 
         ' Button1
@@ -173,7 +174,7 @@ Partial Class Form1
         ' lblTicks
         ' 
         lblTicks.AutoSize = True
-        lblTicks.Location = New Point(109, 35)
+        lblTicks.Location = New Point(109, 9)
         lblTicks.Name = "lblTicks"
         lblTicks.Size = New Size(69, 25)
         lblTicks.TabIndex = 14
@@ -181,7 +182,7 @@ Partial Class Form1
         ' 
         ' Button7
         ' 
-        Button7.Location = New Point(31, 65)
+        Button7.Location = New Point(34, 37)
         Button7.Name = "Button7"
         Button7.Size = New Size(91, 38)
         Button7.TabIndex = 15
@@ -190,18 +191,28 @@ Partial Class Form1
         ' 
         ' Button8
         ' 
-        Button8.Location = New Point(131, 65)
+        Button8.Location = New Point(131, 37)
         Button8.Name = "Button8"
         Button8.Size = New Size(95, 38)
         Button8.TabIndex = 16
         Button8.Text = "Stop timer"
         Button8.UseVisualStyleBackColor = True
         ' 
+        ' Button9
+        ' 
+        Button9.Location = New Point(66, 88)
+        Button9.Name = "Button9"
+        Button9.Size = New Size(112, 34)
+        Button9.TabIndex = 17
+        Button9.Text = "Reset"
+        Button9.UseVisualStyleBackColor = True
+        ' 
         ' Form1
         ' 
         AutoScaleDimensions = New SizeF(10F, 25F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
+        Controls.Add(Button9)
         Controls.Add(Button8)
         Controls.Add(Button7)
         Controls.Add(lblTicks)
@@ -243,5 +254,6 @@ Partial Class Form1
     Friend WithEvents lblTicks As Label
     Friend WithEvents Button7 As Button
     Friend WithEvents Button8 As Button
+    Friend WithEvents Button9 As Button
 
 End Class
