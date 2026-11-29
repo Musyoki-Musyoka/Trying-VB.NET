@@ -109,4 +109,8 @@
         tickCount = tickCount + 1
         lblTicks.Text = "Ticks: " & tickCount.ToString()
     End Sub
+
+    Private Sub Button8_Click(sender As Object, e As EventArgs) Handles Button8.Click
+        Timer1.Stop()
+    End Sub
 End Class
