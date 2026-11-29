@@ -119,4 +119,13 @@
         tickCount = 0
         lblTicks.Text = "Ticks: " & tickCount.ToString()
     End Sub
+
+    Private Sub Button10_Click(sender As Object, e As EventArgs) Handles Button10.Click
+        If results.Count > 0 Then
+            Dim latest As Decimal = results(results.Count - 1)
+            Label1.Text = "Latest result: " & latest.ToString()
+        Else
+            Label1.Text = "No results stored yet."
+        End If
+    End Sub
 End Class

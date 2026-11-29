@@ -42,6 +42,7 @@ Partial Class Form1
         Button7 = New Button()
         Button8 = New Button()
         Button9 = New Button()
+        Button10 = New Button()
         SuspendLayout()
         ' 
         ' Button1
@@ -146,7 +147,7 @@ Partial Class Form1
         lstHistory.FormattingEnabled = True
         lstHistory.Location = New Point(406, 230)
         lstHistory.Name = "lstHistory"
-        lstHistory.Size = New Size(180, 129)
+        lstHistory.Size = New Size(180, 79)
         lstHistory.TabIndex = 11
         ' 
         ' Button6
@@ -161,7 +162,7 @@ Partial Class Form1
         ' lblInputStatus
         ' 
         lblInputStatus.AutoSize = True
-        lblInputStatus.Location = New Point(463, 375)
+        lblInputStatus.Location = New Point(462, 321)
         lblInputStatus.Name = "lblInputStatus"
         lblInputStatus.Size = New Size(164, 25)
         lblInputStatus.TabIndex = 13
@@ -207,11 +208,21 @@ Partial Class Form1
         Button9.Text = "Reset"
         Button9.UseVisualStyleBackColor = True
         ' 
+        ' Button10
+        ' 
+        Button10.Location = New Point(497, 370)
+        Button10.Name = "Button10"
+        Button10.Size = New Size(112, 34)
+        Button10.TabIndex = 18
+        Button10.Text = "Show latest"
+        Button10.UseVisualStyleBackColor = True
+        ' 
         ' Form1
         ' 
         AutoScaleDimensions = New SizeF(10F, 25F)
         AutoScaleMode = AutoScaleMode.Font
         ClientSize = New Size(800, 450)
+        Controls.Add(Button10)
         Controls.Add(Button9)
         Controls.Add(Button8)
         Controls.Add(Button7)
@@ -255,5 +266,6 @@ Partial Class Form1
     Friend WithEvents Button7 As Button
     Friend WithEvents Button8 As Button
     Friend WithEvents Button9 As Button
+    Friend WithEvents Button10 As Button
 
 End Class
