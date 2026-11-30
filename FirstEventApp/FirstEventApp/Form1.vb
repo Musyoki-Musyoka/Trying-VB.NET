@@ -17,11 +17,15 @@
         Dim firstNumber As Decimal
         Dim secondNumber As Decimal
         If Decimal.TryParse(TextBox1.Text, firstNumber) AndAlso Decimal.TryParse(TextBox2.Text, secondNumber) Then
-            Dim total As Decimal = AddNumbers(firstNumber, secondNumber)
-            results.Add(total)
-            Label1.Text = "Total: " & total.ToString() & " | Results stored: " & results.Count.ToString()
+            Try
+                Dim total As Decimal = AddNumbers(firstNumber, secondNumber)
+                results.Add(total)
+                Label1.Text = "Total: " & total.ToString() & " | Results stored: " & results.Count.ToString()
+            Catch ex As OverflowException
+                Label1.Text = "The result is too large or too small."
+            End Try
         Else
-            Label1.Text = "Please enter two valid numbers."
+                Label1.Text = "Please enter two valid numbers."
         End If
     End Sub
 
